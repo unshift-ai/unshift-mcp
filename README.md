@@ -127,6 +127,10 @@ Free to build, preview, and publish to a `app_id.unshift.dev` address. Pro is $2
 - **It saved a draft instead of publishing.** A brand-new site publishes automatically on its first finalize and goes live in about 1 to 2 minutes. An already-live site saves edits as a draft by default; publish it from the editor or ask your assistant to publish explicitly.
 - **Still stuck?** Email support@unshift.ai.
 
+## Skill
+
+An Agent Skill that guides Claude through building, importing, editing, and publishing sites with this connector lives in [`skills/unshift-website-builder`](./skills/unshift-website-builder/SKILL.md).
+
 ## About this repository
 
 This repository is the public listing for the Unshift MCP connector: its MCP Registry manifest (`server.json`) and these connect instructions. The connector itself is a hosted remote server at the endpoint above; the product source lives in Unshift's private repository.
