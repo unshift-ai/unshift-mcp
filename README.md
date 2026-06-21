@@ -109,6 +109,24 @@ Every tool is scoped by OAuth to your own account. Reads are marked **R**. Tools
 
 Free to build, preview, and publish to a `app_id.unshift.dev` address. Pro is $20/mo per published site and adds a custom domain with managed SSL, no Unshift branding, and code export. The AI always runs on your own Claude or ChatGPT account, so Unshift never bills for AI usage.
 
+## FAQ
+
+**Do I need to pay for Claude or ChatGPT?** No. Claude's free tier supports connectors, which is all you need. If you already pay for either, that works too. The AI runs on your own account, so there is no token bill from Unshift.
+
+**Do I own the site? Can I leave?** Yes. It is a real React and Vite codebase that you can export to your own repository (code export is a Pro feature). No proprietary runtime and no lock-in.
+
+**Can it edit or import an existing site?** Yes. It can rebuild a site from a URL and edit existing Unshift sites conversationally.
+
+**Where does my data go?** The AI runs in your own Claude or ChatGPT account. Unshift stores your site content in order to render and publish it, and you can export or delete it anytime (see the privacy policy linked above).
+
+## Troubleshooting and support
+
+- **The connector will not connect.** Add it as a custom connector with the exact URL `https://studio.unshift.ai/api/mcp`, then finish the OAuth sign-in window. Connecting requires a free Unshift account; the sign-in step lets you create one.
+- **A tool seems to be missing.** Clients cache the connector's tool list. If a step needs a tool you do not see, refresh the connector's tools in your client's settings (or remove and re-add the connector), then continue.
+- **"No approval received" or "permission denied" when a tool runs.** That is your client's own per-tool permission prompt (each tool asks once). Click Allow, or enable "always allow" for Unshift, then retry.
+- **It saved a draft instead of publishing.** A brand-new site publishes automatically on its first finalize and goes live in about 1 to 2 minutes. An already-live site saves edits as a draft by default; publish it from the editor or ask your assistant to publish explicitly.
+- **Still stuck?** Email support@unshift.ai.
+
 ## About this repository
 
 This repository is the public listing for the Unshift MCP connector: its MCP Registry manifest (`server.json`) and these connect instructions. The connector itself is a hosted remote server at the endpoint above; the product source lives in Unshift's private repository.
