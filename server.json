@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.unshift-ai/unshift",
+  "title": "Unshift",
+  "description": "Turn Claude or ChatGPT into a website builder that ships a real site to a live URL you own.",
+  "version": "1.0.0",
+  "websiteUrl": "https://unshift.ai",
+  "repository": {
+    "url": "https://github.com/unshift-ai/unshift-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://studio.unshift.ai/api/mcp"
+    }
+  ]
+}
